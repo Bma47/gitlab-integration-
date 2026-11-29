@@ -18,7 +18,7 @@ class Model
     private static string $gitlab_api_url = 'https://gitlab.com/api/v4';
     private static string $url = "https://api.monday.com/v2";
     private static string $api_key = '';
-    public static string $gitlab_private_token = "glpat-wysPPYbCRdjib8HbZyzZ";
+    public static string $gitlab_private_token = ''; // Configure via environment or secret manager.
 
     public static function handleEvent(): void
     {
